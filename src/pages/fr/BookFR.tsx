@@ -109,7 +109,7 @@ const BookFR = () => {
                   <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Quelles tâches ou workflows méritent d'être automatisés en premier</li>
                   <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Où l'IA peut augmenter capacité, vitesse ou qualité même si rien n'est aujourd'hui « cassé »</li>
                   <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Comment la technologie peut améliorer revenus, conversion, marges ou expérience client</li>
-                  <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Si un Automation Sprint à 1 250 € HT ou une mission plus large est la bonne prochaine étape</li>
+                  <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Si un sprint d’automatisation ou une mission plus large est la bonne prochaine étape</li>
                 </ul>
               </div>
             </div>

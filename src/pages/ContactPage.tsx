@@ -79,10 +79,10 @@ const ContactPage = () => {
             <Card>
               <CardContent className="p-6 md:p-8">
                 <Badge variant="outline" className="mb-3">Defined scope · Written proposal</Badge>
-                <h2 id="fixed-price-offer" className="text-2xl font-bold mb-3">AI Automation Sprint — €1,250 excl. VAT</h2>
+                <h2 id="fixed-price-offer" className="text-2xl font-bold mb-3">AI Automation Sprint</h2>
                 <p className="text-muted-foreground mb-4">A fixed-scope engagement for one clearly defined business workflow. We confirm the deliverables, inputs, exclusions and delivery plan in writing before acceptance. Third-party licences and additional integrations are quoted separately when needed.</p>
                 <div className="flex flex-wrap gap-3">
-                  <a href="mailto:greg@nlgconsulting.co?subject=AI%20Automation%20Sprint%20%E2%80%94%20quote%20request&body=Hello%20Gregory%2C%0A%0AI%20would%20like%20a%20written%20proposal%20for%20one%20automation%20workflow.%0A%0ACompany%3A%0AWorkflow%20to%20automate%3A%0AExpected%20outcome%3A%0A" className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Request the €1,250 Sprint proposal <ArrowRight className="h-4 w-4" /></a>
+                  <a href="mailto:greg@nlgconsulting.co?subject=AI%20Automation%20Sprint%20%E2%80%94%20quote%20request&body=Hello%20Gregory%2C%0A%0AI%20would%20like%20a%20written%20proposal%20for%20one%20automation%20workflow.%0A%0ACompany%3A%0AWorkflow%20to%20automate%3A%0AExpected%20outcome%3A%0A" className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Request a tailored Sprint proposal <ArrowRight className="h-4 w-4" /></a>
                   <a href="mailto:greg@nlgconsulting.co?subject=NLG%20Consulting%20%E2%80%94%20custom%20scope%20and%20quote" className="inline-flex items-center justify-center rounded-md border px-5 py-3 text-sm font-semibold hover:bg-muted">Request a custom quote</a>
                 </div>
                 <p className="text-xs text-muted-foreground mt-3">Requesting a proposal does not commit you to purchase. We confirm suitability and payment terms before work begins.</p>

@@ -48,7 +48,7 @@ export const acquisitionInsights: InsightArticle[] = [
         heading: "Move from audit to one bounded implementation",
         paragraphs: [
           "Once one workflow is clearly defined, the fastest way to validate the business case is usually to implement a bounded version and measure it. NLG can turn a selected workflow into an architecture, first working version where access allows, and an industrialization roadmap.",
-          "For a clearly bounded workflow, the NLG AI Automation Sprint is currently €1,250 excluding VAT with no ongoing commitment. Larger or multi-system projects require separate scoping."
+          "Request a tailored Sprint proposal for one workflow. Larger or multi-system projects require separate scoping."
         ]
       }
     ],
@@ -104,7 +104,7 @@ export const acquisitionInsights: InsightArticle[] = [
         heading: "A fixed-scope way to test one CRM workflow",
         paragraphs: [
           "If you already know the CRM workflow you want to improve, NLG can map the current process, define the automation architecture, build a first working version where access allows, and document the next production steps.",
-          "The AI Automation Sprint is currently €1,250 excluding VAT for one bounded workflow, with no ongoing commitment."
+          "Request a written quote for an AI Automation Sprint covering one workflow."
         ]
       }
     ],
@@ -157,7 +157,7 @@ export const acquisitionInsights: InsightArticle[] = [
       {
         heading: "Build one follow-up workflow before scaling",
         paragraphs: [
-          "A focused implementation can connect one trigger, one CRM flow and one approval model before you expand to the full pipeline. NLG's AI Automation Sprint is currently €1,250 excluding VAT for one bounded workflow, with no ongoing commitment."
+          "A focused implementation can connect one trigger, one CRM flow and one approval model before you expand to the full pipeline. Ask NLG for a written Sprint proposal covering that workflow."
         ]
       }
     ],
@@ -210,7 +210,7 @@ export const acquisitionInsights: InsightArticle[] = [
         heading: "Passer de l’audit à une implémentation bornée",
         paragraphs: [
           "Une fois un workflow clairement défini, le moyen le plus rapide de valider le business case est souvent de construire une première version et de la mesurer. NLG peut transformer le workflow choisi en architecture, première version fonctionnelle selon les accès disponibles et roadmap d’industrialisation.",
-          "Pour un workflow bien borné, le NLG AI Automation Sprint est actuellement à 1 250 € HT, sans engagement ultérieur. Les projets multi-systèmes ou plus larges nécessitent un cadrage séparé."
+          "Demandez un devis pour un sprint consacré à un processus précis. Les projets multi-systèmes ou plus larges nécessitent un cadrage séparé."
         ]
       }
     ],
@@ -266,7 +266,7 @@ export const acquisitionInsights: InsightArticle[] = [
         heading: "Tester un workflow CRM à périmètre fixe",
         paragraphs: [
           "Si le workflow à améliorer est déjà identifié, NLG peut cartographier l’existant, définir l’architecture, construire une première version fonctionnelle selon les accès disponibles et documenter la mise en production.",
-          "Le AI Automation Sprint est actuellement proposé à 1 250 € HT pour un workflow borné, sans engagement ultérieur."
+          "Le sprint d’automatisation porte sur un processus précis. Demandez un devis personnalisé."
         ]
       }
     ],
@@ -319,7 +319,7 @@ export const acquisitionInsights: InsightArticle[] = [
       {
         heading: "Construire un workflow de relance avant de scaler",
         paragraphs: [
-          "Une implémentation ciblée peut connecter un trigger, un flux CRM et un modèle de validation avant d’élargir au pipeline complet. Le NLG AI Automation Sprint est actuellement à 1 250 € HT pour un workflow borné, sans engagement ultérieur."
+          "Une implémentation ciblée peut connecter un trigger, un flux CRM et un modèle de validation avant d’élargir au pipeline complet. Demandez un devis à NLG pour ce premier processus."
         ]
       }
     ],

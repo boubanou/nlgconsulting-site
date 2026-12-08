@@ -84,7 +84,7 @@ export const commercialInsights: InsightArticle[] = [
         heading: "Prototype first when the workflow is bounded",
         paragraphs: [
           "When one workflow is clearly defined, a fixed-scope sprint can be more efficient than a large consulting engagement. The goal is to map the current process, define the architecture, build a first working version where access allows, and document the path to production.",
-          "NLG's current AI Automation Sprint is €1,250 excluding VAT for one bounded workflow, with no ongoing commitment. It is designed as a first implementation step, not as a promise that every automation can be completed for the same price."
+          "Share the workflow, its inputs and the outcome you need. NLG will confirm the scope and provide a written Sprint proposal."
         ]
       },
       {
@@ -236,7 +236,7 @@ export const commercialInsights: InsightArticle[] = [
         heading: "Quand un sprint à prix fixe a du sens",
         paragraphs: [
           "Lorsqu’un workflow est bien délimité, un sprint court peut être plus efficace qu’une grosse mission de conseil. L’objectif est de cartographier le processus, définir l’architecture, produire une première version fonctionnelle selon les accès disponibles et documenter la mise en production.",
-          "Le NLG AI Automation Sprint est actuellement proposé à 1 250 € HT pour un workflow précis, sans engagement ultérieur. Cela ne signifie pas que toutes les automatisations ont le même coût : le sprint sert de première étape bornée."
+          "Décrivez le processus, les données disponibles et le résultat attendu. NLG précisera le périmètre du sprint dans un devis personnalisé."
         ]
       },
       {
