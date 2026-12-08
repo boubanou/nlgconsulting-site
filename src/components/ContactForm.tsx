@@ -123,7 +123,7 @@ const ContactForm = () => {
                 <FormItem>
                   <FormLabel>{isFrench ? "Nom complet" : "Name"}</FormLabel>
                   <FormControl>
-                    <Input {...field} />
+                    <Input {...field} autoComplete="name" />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -184,7 +184,8 @@ const ContactForm = () => {
                 <FormItem>
                   <FormLabel>{isFrench ? "Message (facultatif)" : "Message (optional)"}</FormLabel>
                   <FormControl>
-                    <Textarea {...field} rows={5} />
+                    <Textarea {...field} rows={7} maxLength={2000}
+                      placeholder={isFrench ? "Prestation souhaitée :\nObjectif / problème à résoudre :\nOutils actuels :\nDélai souhaité :\nBudget indicatif (facultatif) :" : "Service of interest:\nObjective / problem to solve:\nCurrent tools:\nPreferred timeline:\nIndicative budget (optional):"} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
