@@ -146,6 +146,33 @@ const ServicesFR = () => {
           </div>
         </section>
 
+        <section className="py-16 px-4 bg-background" aria-label="Offres IA au forfait">
+          <div className="container mx-auto max-w-5xl">
+            <h2 className="text-3xl font-bold mb-4">Des prestations IA concrètes, sur devis</h2>
+            <p className="text-muted-foreground mb-8">Choisissez un périmètre initial. Nous définissons les livrables, les critères de validation, les dépendances et le prix avant tout démarrage. Les coûts récurrents éventuels sont précisés séparément.</p>
+            <div className="grid gap-5 md:grid-cols-3">
+              <article className="rounded-xl border border-border p-6 flex flex-col">
+                <h3 className="text-xl font-semibold mb-3">Diagnostic IA</h3>
+                <p className="text-sm text-muted-foreground mb-5 flex-1">Cartographie d’un processus, identification des gains potentiels et feuille de route priorisée.</p>
+                <Link to="/fr/conseil-ia" className="text-primary underline mb-4">Découvrir la prestation</Link>
+                <Button asChild><Link to="/fr/contact">Demander un devis</Link></Button>
+              </article>
+              <article className="rounded-xl border border-border p-6 flex flex-col">
+                <h3 className="text-xl font-semibold mb-3">Pilote d’automatisation</h3>
+                <p className="text-sm text-muted-foreground mb-5 flex-1">Un workflow défini, intégration aux outils convenus, tests et documentation de prise en main.</p>
+                <Link to="/fr/automation-ia" className="text-primary underline mb-4">Découvrir la prestation</Link>
+                <Button asChild><Link to="/fr/contact">Demander un devis</Link></Button>
+              </article>
+              <article className="rounded-xl border border-border p-6 flex flex-col">
+                <h3 className="text-xl font-semibold mb-3">Système commercial IA</h3>
+                <p className="text-sm text-muted-foreground mb-5 flex-1">Qualification, suivi CRM et automatisation des tâches commerciales sur un périmètre convenu.</p>
+                <Link to="/fr/automation-commerciale-ia" className="text-primary underline mb-4">Découvrir la prestation</Link>
+                <Button asChild><Link to="/fr/contact">Demander un devis</Link></Button>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <MainFooterFR />
       </div>
     </>
