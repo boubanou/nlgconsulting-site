@@ -21,14 +21,7 @@ const WebLandingFR = () => {
         "name": "Site Web en 72 Heures - NLG Studio",
         "provider": { "@type": "Organization", "name": "NLG Consulting" },
         "description": "Développement de site web professionnel livré en moins de 72 heures. Inclut design UX/UI, copywriting, optimisation SEO, intégration CRM et paiements Stripe.",
-        "url": "https://www.nlgconsulting.co/fr/site-internet",
-        "offers": {
-          "@type": "AggregateOffer",
-          "lowPrice": "749",
-          "highPrice": "2499",
-          "priceCurrency": "EUR",
-          "offerCount": "3"
-        }
+        "url": "https://www.nlgconsulting.co/fr/site-internet"
       },
       {
         "@type": "BreadcrumbList",
@@ -88,8 +81,8 @@ const WebLandingFR = () => {
   return (
     <>
       <Helmet>
-        <title>Création Site Web 72h | Dès 749€ | SEO + Stripe Inclus | NLG Studio</title>
-        <meta name="description" content="Lancez votre site web optimisé conversion en 72h. Design UX, SEO, paiements Stripe, CRM. 100% propriétaire du code. À partir de 749€." />
+        <title>Création Site Web 72h | SEO + Stripe Inclus | NLG Studio</title>
+        <meta name="description" content="Lancez votre site web optimisé conversion en 72h. Design UX, SEO, paiements Stripe, CRM. 100% propriétaire du code." />
         <link rel="canonical" href="https://www.nlgconsulting.co/fr/site-internet" />
         <link rel="alternate" hrefLang="en" href="https://www.nlgconsulting.co/web" />
         <link rel="alternate" hrefLang="fr" href="https://www.nlgconsulting.co/fr/site-internet" />
@@ -97,12 +90,12 @@ const WebLandingFR = () => {
         <meta name="robots" content="index, follow" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.nlgconsulting.co/fr/site-internet" />
-        <meta property="og:title" content="Création Site Web 72h | Dès 749€ | SEO + Stripe Inclus" />
+        <meta property="og:title" content="Création Site Web 72h | SEO + Stripe Inclus" />
         <meta property="og:description" content="Lancez votre site web optimisé conversion en 72h. Design UX, SEO, paiements Stripe, CRM. 100% propriétaire du code." />
         <meta property="og:image" content="https://www.nlgconsulting.co/logo.svg" />
         <meta property="og:locale" content="fr_FR" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Création Site Web 72h | Dès 749€ | SEO + Stripe Inclus" />
+        <meta name="twitter:title" content="Création Site Web 72h | SEO + Stripe Inclus" />
         <meta name="twitter:description" content="Lancez votre site web optimisé conversion en 72h. Design UX, SEO, paiements Stripe, CRM. 100% propriétaire du code." />
         <meta name="twitter:image" content="https://www.nlgconsulting.co/logo.svg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
