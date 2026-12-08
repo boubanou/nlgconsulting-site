@@ -255,7 +255,7 @@ const recommendations: Record<Lang, Record<string, Recommendation>> = {
       description:
         "Your answers point to a bounded workflow that can be mapped, prototyped and measured quickly. The best first step is a focused automation sprint rather than a broad AI transformation project.",
       route: "/ai-automation",
-      offer: "Fixed scope · €1,250 excl. VAT · no ongoing commitment",
+      offer: "Defined scope · Personalised quote",
     },
     pipeline: {
       key: "pipeline",
@@ -293,7 +293,7 @@ const recommendations: Record<Lang, Record<string, Recommendation>> = {
       description:
         "Vos réponses indiquent un workflow bien délimité qui peut être cartographié, prototypé et mesuré rapidement. La meilleure première étape est un sprint ciblé plutôt qu’un grand projet de transformation IA.",
       route: "/fr/automation-ia",
-      offer: "Périmètre fixe · 1 250 € HT · sans engagement ultérieur",
+      offer: "Périmètre défini · Devis personnalisé",
     },
     pipeline: {
       key: "pipeline",
