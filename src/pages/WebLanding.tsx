@@ -34,7 +34,7 @@ const WebLanding = () => {
         "@type": "FAQPage",
         "mainEntity": [
           { "@type": "Question", "name": "Is the payment secure?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, all payments are processed by Stripe, the world leader in online payments. Your banking data is encrypted according to PCI-DSS standards and is never stored on our servers." } },
-          { "@type": "Question", "name": "What happens after the deposit?", "acceptedAnswer": { "@type": "Answer", "text": "Upon receiving your deposit, we contact you within 24 hours to schedule a 30-minute brief. Then, we begin creating your website." } },
+          { "@type": "Question", "name": "How do we start a project?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a discovery call. We agree the scope, delivery milestones and commercial terms in a written proposal before any payment or development." } },
           { "@type": "Question", "name": "Do I own the website?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. After full payment, you become 100% owner of your website. We provide the complete source code." } },
           { "@type": "Question", "name": "Is SEO included?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, all our packages include an optimized SEO structure with unique meta titles and descriptions for each page." } },
           { "@type": "Question", "name": "Can I use my own domain name?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, you can use your own domain name. Domain and DNS setup is included in all our packages." } }
