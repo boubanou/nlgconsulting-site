@@ -21,14 +21,7 @@ const WebLanding = () => {
         "name": "Website in 72 Hours - NLG Studio",
         "provider": { "@type": "Organization", "name": "NLG Consulting", "url": "https://www.nlgconsulting.co" },
         "description": "Professional website development delivered in under 72 hours. Includes UX/UI design, copywriting, SEO optimization, CRM integration, and Stripe payment processing.",
-        "url": "https://www.nlgconsulting.co/web",
-        "offers": {
-          "@type": "AggregateOffer",
-          "lowPrice": "749",
-          "highPrice": "2499",
-          "priceCurrency": "EUR",
-          "offerCount": "3"
-        }
+        "url": "https://www.nlgconsulting.co/web"
       },
       {
         "@type": "BreadcrumbList",
@@ -54,7 +47,7 @@ const WebLanding = () => {
     <>
       <Helmet>
         <title>Website in 72 Hours | High-Converting B2B Sites | NLG Consulting</title>
-        <meta name="description" content="Get a revenue-ready website in 72 hours. Designed for conversion, optimized for SEO. From landing pages to full platforms. Starting at €749." />
+        <meta name="description" content="Get a revenue-ready website in 72 hours. Designed for conversion, optimized for SEO. From landing pages to full platforms." />
         <link rel="canonical" href="https://www.nlgconsulting.co/web" />
         <link rel="alternate" hrefLang="en" href="https://www.nlgconsulting.co/web" />
         <link rel="alternate" hrefLang="fr" href="https://www.nlgconsulting.co/fr/site-internet" />
