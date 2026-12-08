@@ -22,8 +22,8 @@ const Index = () => {
         "@type": "Organization",
         "name": "NLG Consulting",
         "alternateName": "Next Level Growth Consulting",
-        "url": "https://nlgconsulting.co",
-        "logo": "https://nlgconsulting.co/logo.svg",
+        "url": "https://www.nlgconsulting.co",
+        "logo": "https://www.nlgconsulting.co/logo.svg",
         "description": "B2B/B2C prospecting outsourcing expert. Lead generation & qualified appointment setting delivering 15-30 meetings/month.",
         "founder": {
           "@type": "Person",
@@ -43,42 +43,6 @@ const Index = () => {
           "email": "greg@nlgconsulting.co",
           "contactType": "Sales",
           "availableLanguage": ["French", "English", "Hebrew"]
-        },
-        "sameAs": [
-          "https://www.linkedin.com/company/nlgconsulting"
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Europe",
-          "addressCountry": "FR"
-        }
-      },
-      {
-        "@type": "LocalBusiness",
-        "name": "NLG Consulting",
-        "image": "https://nlgconsulting.co/logo.svg",
-        "@id": "https://nlgconsulting.co",
-        "url": "https://nlgconsulting.co",
-        "telephone": "+33-XXX-XXX-XXX",
-        "email": "greg@nlgconsulting.co",
-        "priceRange": "€€€",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Business Services",
-          "addressLocality": "Paris",
-          "postalCode": "75000",
-          "addressCountry": "FR"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 48.8566,
-          "longitude": 2.3522
-        },
-        "openingHoursSpecification": {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "18:00"
         },
         "sameAs": [
           "https://www.linkedin.com/company/nlgconsulting"
@@ -107,17 +71,11 @@ const Index = () => {
             }
           ]
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "45",
-          "bestRating": "5"
-        },
         "potentialAction": {
           "@type": "ReserveAction",
           "target": {
             "@type": "EntryPoint",
-            "urlTemplate": "https://nlgconsulting.co/book",
+            "urlTemplate": "https://www.nlgconsulting.co/book",
             "actionPlatform": [
               "http://schema.org/DesktopWebPlatform",
               "http://schema.org/MobileWebPlatform"
@@ -165,19 +123,19 @@ const Index = () => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://nlgconsulting.co"
+            "item": "https://www.nlgconsulting.co"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Services",
-            "item": "https://nlgconsulting.co/services"
+            "item": "https://www.nlgconsulting.co/services"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Contact",
-            "item": "https://nlgconsulting.co/contact"
+            "item": "https://www.nlgconsulting.co/contact"
           }
         ]
       }
@@ -226,21 +184,21 @@ const Index = () => {
         <title>B2B Lead Generation & Appointment Setting | NLG Consulting</title>
         <meta
           name="description"
-          content="Outsource your B2B/B2C sales prospecting. 15-30 qualified meetings/month via LinkedIn, email, SDR calls. Turnkey solution to scale your pipeline without hiring. Guaranteed ROI from month 1."
+          content="Outsource your B2B/B2C sales prospecting. 15-30 qualified meetings/month via LinkedIn, email, SDR calls. Turnkey solution to scale your pipeline without hiring. Request a tailored quote for your business."
         />
         <meta
           name="keywords"
           content="B2B prospecting outsourcing, qualified appointment setting, B2C lead generation, outsourced SDR, appointment setting services, LinkedIn B2B outreach, cold email prospecting, sales pipeline outsourcing, qualified B2B meetings, scale without hiring"
         />
-        <link rel="canonical" href="https://nlgconsulting.co/" />
+        <link rel="canonical" href="https://www.nlgconsulting.co/" />
         <meta name="robots" content="index, follow" />
         
         {/* Open Graph */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nlgconsulting.co/" />
+        <meta property="og:url" content="https://www.nlgconsulting.co/" />
         <meta property="og:title" content="B2B Lead Generation & Appointment Setting – NLG Consulting" />
         <meta property="og:description" content="Professional B2B lead generation delivering 15-30 qualified meetings per month." />
-        <meta property="og:image" content="https://nlgconsulting.co/logo.svg" />
+        <meta property="og:image" content="https://www.nlgconsulting.co/logo.svg" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
