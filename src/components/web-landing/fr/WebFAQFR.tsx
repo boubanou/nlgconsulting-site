@@ -13,8 +13,8 @@ const WebFAQFR = () => {
       answer: "Oui, tous les paiements sont traités par Stripe, leader mondial des paiements en ligne. Vos données bancaires sont cryptées selon les normes PCI-DSS et ne sont jamais stockées sur nos serveurs. Vous recevez automatiquement une facture après chaque paiement.",
     },
     {
-      question: "Que se passe-t-il après le versement de l'acompte ?",
-      answer: "Dès réception de votre acompte, nous vous contactons sous 24 heures pour planifier un brief de 30 minutes. Ensuite, nous commençons la création de votre site. Vous recevez une première version en quelques jours, suivie des ajustements avant la livraison finale.",
+      question: "Comment démarrer un projet ?",
+      answer: "Nous commençons par un appel découverte. Le périmètre, les étapes de livraison et les conditions commerciales sont définis dans une proposition écrite avant tout paiement ou développement.",
     },
     {
       question: "Suis-je propriétaire du site web ?",
