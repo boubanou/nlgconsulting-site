@@ -8,6 +8,8 @@ export type Language = "en" | "fr";
 // Never guess translated slugs by adding or removing "/fr": this previously
 // generated 404s for articles and some sales landing pages.
 const extraAlternates: Record<string, string> = {
+  "/contact": "/fr/contact",
+  "/fr/contact": "/contact",
   "/privacy-policy": "/fr/politique-confidentialite",
   "/fr/politique-confidentialite": "/privacy-policy",
   // The website service terms currently exist in English only.
