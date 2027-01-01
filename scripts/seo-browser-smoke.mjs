@@ -50,6 +50,75 @@ try {
     await page.close();
   }
 
+
+  // Exercise actual SPA navigation in both responsive menus. Correct hrefs alone
+  // do not prove that <html lang> and the managed head are updated after a click.
+  const metadata = {
+    "/": { lang: "en", alternate: "/fr", description: "Done-for-you AI automation and consulting for small and growing businesses. Save time, improve operations and grow revenue — or talk to the NLG website and let it guide you." },
+    "/fr": { lang: "fr", alternate: "/", description: "Automatisation IA et conseil IA pour PME et entreprises en croissance. Gagnez du temps, améliorez vos opérations et vos revenus — ou parlez directement au site NLG." },
+    "/contact": { lang: "en", alternate: "/fr/contact", description: "Contact NLG Consulting to discuss AI-powered growth systems, revenue operations, strategic advisory and commercial execution for FinTech, PropTech and B2B companies." },
+    "/fr/contact": { lang: "fr", alternate: "/contact", description: "Contactez NLG Consulting pour discuter de systèmes de croissance IA, revenue operations et conseil stratégique pour FinTech, PropTech et entreprises B2B." },
+  };
+  const origin = "https://www.nlgconsulting.co";
+  async function assertRuntimeHead(page, path) {
+    const { lang, alternate, description } = metadata[path];
+    const en = lang === "en" ? path : alternate;
+    const fr = lang === "fr" ? path : alternate;
+    await page.waitForFunction(({ path, lang, description, origin, en, fr }) => {
+      const canonicals = [...document.head.querySelectorAll('link[rel="canonical"]')];
+      const descriptions = [...document.head.querySelectorAll('meta[name="description"]')];
+      const alternates = [...document.head.querySelectorAll('link[rel="alternate"][hreflang]')];
+      return location.pathname === path && document.documentElement.lang === lang &&
+        canonicals.length === 1 && canonicals[0].getAttribute("data-rh") === "true" && canonicals[0].href === origin + path &&
+        descriptions.length === 1 && descriptions[0].content === description &&
+        alternates.length === 3 &&
+        [["en", en], ["fr", fr], ["x-default", en]].every(([language, target]) =>
+          alternates.filter(link => link.hreflang === language && link.href === origin + target).length === 1);
+    }, { path, lang, description, origin, en, fr }, { timeout: 15000 });
+    assert.equal(await page.evaluate(() => window.__nlgSpaSmokeMarker), "same-document", path + " unexpectedly reloaded");
+    console.log("PASS runtime head " + path + ": lang=" + lang + ", one canonical and description, three correct alternates");
+  }
+
+  for (const mobile of [false, true]) {
+    const page = await browser.newPage({
+      viewport: mobile ? { width: 390, height: 844 } : { width: 1366, height: 900 },
+      locale: "en-US",
+      isMobile: mobile,
+      hasTouch: mobile,
+    });
+    await page.addInitScript(() => {
+      localStorage.setItem("nlg_language_redirect_done", "true");
+      localStorage.setItem("nlgconsent-v2", JSON.stringify({ analytics: false, marketing: false, timestamp: Date.now() }));
+    });
+    const errors = [];
+    page.on("pageerror", error => errors.push(error.message));
+    await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+    await page.locator("h1").first().waitFor({ state: "visible" });
+    await page.evaluate(() => { window.__nlgSpaSmokeMarker = "same-document"; });
+    console.log("Checking runtime head in " + (mobile ? "mobile (390px)" : "desktop (1366px)") + " menu");
+    await assertRuntimeHead(page, "/");
+
+    async function clickMenuLink(currentLang, label) {
+      if (mobile) {
+        await page.getByRole("button", { name: currentLang === "fr" ? "Ouvrir le menu" : "Open menu", exact: true }).click();
+      }
+      await page.getByRole("link", { name: label, exact: true }).first().click();
+    }
+
+    await clickMenuLink("en", mobile ? "🇫🇷 Français" : "FR");
+    await assertRuntimeHead(page, "/fr");
+    await clickMenuLink("fr", mobile ? "🇬🇧 English" : "EN");
+    await assertRuntimeHead(page, "/");
+    await clickMenuLink("en", "Contact");
+    await assertRuntimeHead(page, "/contact");
+    await clickMenuLink("en", mobile ? "🇫🇷 Français" : "FR");
+    await assertRuntimeHead(page, "/fr/contact");
+    await clickMenuLink("fr", mobile ? "🇬🇧 English" : "EN");
+    await assertRuntimeHead(page, "/contact");
+    assert.deepEqual(errors, [], "runtime SPA errors");
+    await page.close();
+  }
+
   const languageCases = [
     ["/insights", "/fr/ressources"],
     ["/fr/ressources", "/insights"],
