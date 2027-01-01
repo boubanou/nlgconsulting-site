@@ -1,5 +1,5 @@
-import { lazy, Suspense, type ReactNode } from "react";
-import { BrowserRouter, StaticRouter, Routes, Route } from "react-router-dom";
+import { lazy, Suspense, useEffect, type ReactNode } from "react";
+import { BrowserRouter, StaticRouter, Routes, Route, useLocation } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -264,6 +264,19 @@ export const AppRoutes = () => (
 const AppRouter = ({ ssrLocation, children }: { ssrLocation?: string; children: ReactNode }) =>
   ssrLocation ? <StaticRouter location={ssrLocation}>{children}</StaticRouter> : <BrowserRouter>{children}</BrowserRouter>;
 
+// The prerender sets <html lang> for direct requests. Keep it in sync with
+// the router as visitors switch language without a full document reload.
+const DocumentLanguage = () => {
+  const { pathname } = useLocation();
+  const language = /^\/fr(?:\/|$)/.test(pathname) ? "fr" : "en";
+
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
+  return null;
+};
+
 // `ssrLocation` is only passed by the build-time prerender (src/entry-server.tsx).
 const App = ({ ssrLocation }: { ssrLocation?: string }) => {
   return (
@@ -271,6 +284,7 @@ const App = ({ ssrLocation }: { ssrLocation?: string }) => {
     <Toaster />
     <Sonner />
     <AppRouter ssrLocation={ssrLocation}>
+      <DocumentLanguage />
       <CookieConsent />
       <Suspense fallback={null}><GlobalVoiceGuide /></Suspense>
       <ScrollToTop />
