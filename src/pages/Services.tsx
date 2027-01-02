@@ -218,6 +218,33 @@ const Services = () => {
           </div>
         </section>
 
+        <section className="py-16 px-4 bg-background" aria-label="Fixed-scope AI engagements">
+          <div className="container mx-auto max-w-5xl">
+            <h2 className="text-3xl font-bold mb-4">Practical AI engagements, quoted upfront</h2>
+            <p className="text-muted-foreground mb-8">Choose a starting scope. Deliverables, acceptance criteria, dependencies and price are agreed before work starts. Any recurring costs are identified separately.</p>
+            <div className="grid gap-5 md:grid-cols-3">
+              <article className="rounded-xl border border-border p-6 flex flex-col">
+                <h3 className="text-xl font-semibold mb-3">AI workflow assessment</h3>
+                <p className="text-sm text-muted-foreground mb-5 flex-1">Process mapping, potential efficiency gains and a prioritised implementation roadmap.</p>
+                <Link to="/ai-consulting" className="text-primary underline mb-4">Explore the service</Link>
+                <Button asChild><Link to="/contact">Request a quote</Link></Button>
+              </article>
+              <article className="rounded-xl border border-border p-6 flex flex-col">
+                <h3 className="text-xl font-semibold mb-3">Automation pilot</h3>
+                <p className="text-sm text-muted-foreground mb-5 flex-1">One agreed workflow, integrations, acceptance tests and handover documentation.</p>
+                <Link to="/ai-automation" className="text-primary underline mb-4">Explore the service</Link>
+                <Button asChild><Link to="/contact">Request a quote</Link></Button>
+              </article>
+              <article className="rounded-xl border border-border p-6 flex flex-col">
+                <h3 className="text-xl font-semibold mb-3">AI sales system</h3>
+                <p className="text-sm text-muted-foreground mb-5 flex-1">Lead qualification, CRM follow-up and sales task automation within an agreed scope.</p>
+                <Link to="/ai-sales-automation" className="text-primary underline mb-4">Explore the service</Link>
+                <Button asChild><Link to="/contact">Request a quote</Link></Button>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <MainFooter />
       </div>
     </>

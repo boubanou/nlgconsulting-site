@@ -13,8 +13,8 @@ const WebFAQ = () => {
       answer: "Yes, all payments are processed by Stripe, the world leader in online payments. Your banking data is encrypted according to PCI-DSS standards and is never stored on our servers. You automatically receive an invoice after each payment.",
     },
     {
-      question: "What happens after the deposit?",
-      answer: "Upon receiving your deposit, we contact you within 24 hours to schedule a 30-minute brief. Then, we begin creating your website. You receive a first version within a few days, followed by adjustments before final delivery.",
+      question: "How do we start a project?",
+      answer: "Start with a discovery call. We agree the scope, delivery milestones and commercial terms in a written proposal before any payment or development.",
     },
     {
       question: "Do I own the website?",

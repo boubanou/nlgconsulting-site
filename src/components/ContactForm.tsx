@@ -23,10 +23,10 @@ import { hasVisitorAnalyticsConsent } from "@/lib/visitorIntent";
 import { useLocation } from "react-router-dom";
 
 const createContactSchema = (isFrench: boolean) => z.object({
-  name: z.string().min(2, isFrench ? "Le nom doit contenir au moins 2 caractères." : "Name must be at least 2 characters"),
-  email: z.string().email(isFrench ? "Adresse e-mail invalide." : "Invalid email address"),
-  company: z.string().optional(),
-  phone: z.string().optional(),
+  name: z.string().trim().min(2, isFrench ? "Le nom doit contenir au moins 2 caractères." : "Name must be at least 2 characters").max(100, isFrench ? "Le nom est limité à 100 caractères." : "Name must be at most 100 characters"),
+  email: z.string().trim().email(isFrench ? "Adresse e-mail invalide." : "Invalid email address").max(255, isFrench ? "L’adresse e-mail est limitée à 255 caractères." : "Email must be at most 255 characters"),
+  company: z.string().trim().max(100, isFrench ? "Le nom de l’entreprise est limité à 100 caractères." : "Company name must be at most 100 characters").optional(),
+  phone: z.string().trim().max(50, isFrench ? "Le numéro est limité à 50 caractères." : "Phone number must be at most 50 characters").optional(),
   message: z.string().max(2000, isFrench ? "Le message ne peut pas dépasser 2 000 caractères." : "Message must not exceed 2,000 characters").optional().or(z.literal("")),
   urgent: z.boolean().default(false),
   consent: z.boolean().refine((val) => val === true, isFrench ? "Vous devez accepter la politique de confidentialité." : "You must accept the privacy policy"),
@@ -123,7 +123,7 @@ const ContactForm = () => {
                 <FormItem>
                   <FormLabel>{isFrench ? "Nom complet" : "Name"}</FormLabel>
                   <FormControl>
-                    <Input {...field} />
+                    <Input {...field} autoComplete="name" />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -184,7 +184,8 @@ const ContactForm = () => {
                 <FormItem>
                   <FormLabel>{isFrench ? "Message (facultatif)" : "Message (optional)"}</FormLabel>
                   <FormControl>
-                    <Textarea {...field} rows={5} />
+                    <Textarea {...field} rows={7} maxLength={2000}
+                      placeholder={isFrench ? "Prestation souhaitée :\nObjectif / problème à résoudre :\nOutils actuels :\nDélai souhaité :\nBudget indicatif (facultatif) :" : "Service of interest:\nObjective / problem to solve:\nCurrent tools:\nPreferred timeline:\nIndicative budget (optional):"} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>

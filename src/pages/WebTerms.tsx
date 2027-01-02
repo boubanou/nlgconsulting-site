@@ -27,7 +27,7 @@ const WebTerms = () => {
               <section>
                 <h2 className="text-2xl font-semibold text-foreground mb-4">1. Services Offered</h2>
                 
-                <h3 className="text-xl font-medium text-foreground mt-6 mb-3">Starter Pack – €749</h3>
+                <h3 className="text-xl font-medium text-foreground mt-6 mb-3">Starter Pack – Custom Quote</h3>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>3-4 page website</li>
                   <li>Integrated contact form</li>
@@ -38,7 +38,7 @@ const WebTerms = () => {
                   <li>Source code provided upon delivery</li>
                 </ul>
                 
-                <h3 className="text-xl font-medium text-foreground mt-6 mb-3">Intermediate Pack – €999</h3>
+                <h3 className="text-xl font-medium text-foreground mt-6 mb-3">Intermediate Pack – Custom Quote</h3>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>Complete website with blog</li>
                   <li>Calendly integration</li>

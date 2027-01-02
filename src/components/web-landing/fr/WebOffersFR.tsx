@@ -1,13 +1,10 @@
-import { Check, Calendar, ExternalLink, Sparkles, Zap, Briefcase } from "lucide-react";
+import { Check, Calendar, Sparkles, Zap, Briefcase } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const WebOffersFR = () => {
   const offers = [
     {
       name: "Pack Starter",
-      price: "749€",
-      originalPrice: "1 099€",
-      deposit: "50%",
       deliveryTime: "7 jours ouvrés",
       features: [
         "Site web 3-4 pages",
@@ -18,16 +15,12 @@ const WebOffersFR = () => {
         "Configuration domaine & DNS",
         "Code source fourni",
       ],
-      cta: "Payer l'acompte – Pack Starter",
-      link: "https://buy.stripe.com/3cI7sMcTrdbOgDWeI31ck03",
+      cta: "Discuter de mon projet",
       popular: false,
       gradient: "from-slate-500 to-slate-600",
     },
     {
       name: "Pack Intermédiaire",
-      price: "999€",
-      originalPrice: "1 499€",
-      deposit: "50%",
       deliveryTime: "7-10 jours ouvrés",
       features: [
         "Site complet avec blog",
@@ -38,16 +31,12 @@ const WebOffersFR = () => {
         "Configuration domaine & DNS",
         "Code source fourni",
       ],
-      cta: "Payer l'acompte – Pack Intermédiaire",
-      link: "https://buy.stripe.com/14AaEY06FdbObjCgQb1ck04",
+      cta: "Discuter de mon projet",
       popular: true,
       gradient: "from-primary to-primary/80",
     },
     {
       name: "Pack Pro",
-      price: "Sur devis",
-      originalPrice: null,
-      deposit: null,
       deliveryTime: "Selon le projet",
       features: [
         "E-commerce complet",
@@ -58,10 +47,8 @@ const WebOffersFR = () => {
         "Support technique dédié",
       ],
       description: "Pour les projets complexes nécessitant une approche personnalisée. Discutons de vos besoins spécifiques lors d'un appel découverte gratuit.",
-      cta: "Réserver un appel",
-      link: "https://calendly.com/greg-nlgconsulting/15min",
+      cta: "Discuter de mon projet",
       popular: false,
-      isCustom: true,
       gradient: "from-secondary to-secondary/80",
     },
   ];
@@ -83,7 +70,7 @@ const WebOffersFR = () => {
             Sites web haute performance, optimisés pour Google
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Choisissez l'offre adaptée à vos besoins. Paiement sécurisé, livraison rapide, code source fourni.
+            Choisissez le périmètre adapté à votre projet. Discutons des livrables et du devis lors d'un appel.
           </p>
         </header>
 
@@ -111,25 +98,7 @@ const WebOffersFR = () => {
               <div className="text-center mb-5 md:mb-6 pt-2">
                 <h3 className="text-lg md:text-xl font-bold text-foreground mb-3">{offer.name}</h3>
                 
-                <div className="flex items-center justify-center gap-2 mb-2">
-                  <span className={`text-3xl md:text-4xl font-bold ${offer.popular ? "text-primary" : "text-foreground"}`}>
-                    {offer.price}
-                  </span>
-                  {offer.originalPrice && (
-                    <span className="text-base md:text-lg text-muted-foreground line-through">{offer.originalPrice}</span>
-                  )}
-                </div>
-                
-                {offer.originalPrice && (
-                  <div className="inline-flex items-center bg-green-500/10 text-green-600 text-xs font-semibold px-2 py-1 rounded-full mb-2">
-                    Économisez {parseInt(offer.originalPrice.replace(/[^0-9]/g, '')) - parseInt(offer.price.replace(/[^0-9]/g, ''))}€
-                  </div>
-                )}
-                
-                {offer.deposit && (
-                  <p className="text-sm text-muted-foreground">Acompte : {offer.deposit}</p>
-                )}
-                
+                <p className="text-sm font-medium text-foreground">Proposition personnalisée</p>
                 <p className="text-sm text-primary font-medium mt-2 flex items-center justify-center gap-1">
                   <Zap className="w-4 h-4" />
                   Livraison : {offer.deliveryTime}
@@ -165,27 +134,16 @@ const WebOffersFR = () => {
                   }`}
                   variant={offer.popular ? "default" : "outline"}
                   size="lg"
-                  onClick={() => window.open(offer.link, "_blank")}
+                  asChild
                 >
-                  {offer.isCustom ? <Calendar className="w-4 h-4 flex-shrink-0" /> : <ExternalLink className="w-4 h-4 flex-shrink-0" />}
-                  <span className="text-sm md:text-base text-center">{offer.cta}</span>
+                  <a href="/fr/rendez-vous"><Calendar className="w-4 h-4 flex-shrink-0" /><span className="text-sm md:text-base text-center">{offer.cta}</span></a>
                 </Button>
 
-                {!offer.isCustom && (
-                  <p className="text-xs text-muted-foreground text-center mt-4 flex items-center justify-center gap-2">
-                    <span className="w-1 h-1 rounded-full bg-green-500" />
-                    Paiement sécurisé
-                    <span className="w-1 h-1 rounded-full bg-green-500" />
-                    Facture incluse
-                  </p>
-                )}
-
-                {offer.isCustom && (
+                
                   <p className="text-xs text-muted-foreground text-center mt-4 flex items-center justify-center gap-2">
                     <Briefcase className="w-3 h-3" />
                     Appel découverte gratuit de 15 min
                   </p>
-                )}
               </div>
             </div>
           ))}

@@ -108,7 +108,7 @@ const Book = () => {
                   <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Which tasks or workflows are worth automating first</li>
                   <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Where AI can increase capacity, speed or quality even if nothing is currently “broken”</li>
                   <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> How technology could improve revenue, conversion, margins or customer experience</li>
-                  <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Whether a €1,250 Automation Sprint or a broader engagement is the right next step</li>
+                  <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" /> Whether an Automation Sprint or a broader engagement is the right next step</li>
                 </ul>
               </div>
             </div>

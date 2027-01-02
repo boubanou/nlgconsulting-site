@@ -127,7 +127,7 @@ const AIAutomation = () => {
         <section className="py-16 px-4 bg-primary text-primary-foreground">
           <div className="container-tight text-center">
             <p className="text-sm uppercase tracking-wide opacity-80 mb-3">AI Automation Sprint</p>
-            <h2 className="text-primary-foreground mb-4">Start With One Real Workflow — €1,250 Excl. VAT</h2>
+            <h2 className="text-primary-foreground mb-4">Request a Quote for One Workflow</h2>
             <p className="text-lg opacity-90 mb-3 max-w-2xl mx-auto">One clearly defined workflow. We map it, choose the right tools, build a working first version where access allows, and document the path to production.</p>
             <p className="text-sm opacity-80 mb-8 max-w-2xl mx-auto">No ongoing commitment. Start small, measure the value, then expand only when it makes business sense.</p>
             <Button asChild size="lg" variant="secondary"><Link to="/book">Discuss Your Workflow <ArrowRight className="ml-2 w-4 h-4" /></Link></Button>

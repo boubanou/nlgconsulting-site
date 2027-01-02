@@ -1,13 +1,10 @@
-import { Check, Calendar, ExternalLink, Sparkles, Zap, Briefcase } from "lucide-react";
+import { Check, Calendar, Sparkles, Zap, Briefcase } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const WebOffers = () => {
   const offers = [
     {
       name: "Starter Pack",
-      price: "€749",
-      originalPrice: "€1,099",
-      deposit: "50%",
       deliveryTime: "7 business days",
       features: [
         "3-4 page website",
@@ -18,16 +15,12 @@ const WebOffers = () => {
         "Domain & DNS setup",
         "Source code provided",
       ],
-      cta: "Pay Deposit – Starter Pack",
-      link: "https://buy.stripe.com/3cI7sMcTrdbOgDWeI31ck03",
+      cta: "Discuss my project",
       popular: false,
       gradient: "from-slate-500 to-slate-600",
     },
     {
       name: "Intermediate Pack",
-      price: "€999",
-      originalPrice: "€1,499",
-      deposit: "50%",
       deliveryTime: "7-10 business days",
       features: [
         "Complete website with blog",
@@ -38,16 +31,12 @@ const WebOffers = () => {
         "Domain & DNS setup",
         "Source code provided",
       ],
-      cta: "Pay Deposit – Intermediate Pack",
-      link: "https://buy.stripe.com/14AaEY06FdbObjCgQb1ck04",
+      cta: "Discuss my project",
       popular: true,
       gradient: "from-primary to-primary/80",
     },
     {
       name: "Pro Pack",
-      price: "Custom Quote",
-      originalPrice: null,
-      deposit: null,
       deliveryTime: "Based on project",
       features: [
         "Full e-commerce",
@@ -58,10 +47,8 @@ const WebOffers = () => {
         "Dedicated technical support",
       ],
       description: "For complex projects requiring a personalized approach. Let's discuss your specific needs in a free discovery call.",
-      cta: "Book a Call",
-      link: "https://calendly.com/greg-nlgconsulting/15min",
+      cta: "Discuss my project",
       popular: false,
-      isCustom: true,
       gradient: "from-secondary to-secondary/80",
     },
   ];
@@ -83,7 +70,7 @@ const WebOffers = () => {
             High-performance websites, optimized for Google
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Choose the offer that suits your needs. Secure payment, fast delivery, source code provided.
+            Choose the scope that fits your project. Discuss deliverables and a tailored quote on a call.
           </p>
         </header>
 
@@ -111,25 +98,7 @@ const WebOffers = () => {
               <div className="text-center mb-5 md:mb-6 pt-2">
                 <h3 className="text-lg md:text-xl font-bold text-foreground mb-3">{offer.name}</h3>
                 
-                <div className="flex items-center justify-center gap-2 mb-2">
-                  <span className={`text-3xl md:text-4xl font-bold ${offer.popular ? "text-primary" : "text-foreground"}`}>
-                    {offer.price}
-                  </span>
-                  {offer.originalPrice && (
-                    <span className="text-base md:text-lg text-muted-foreground line-through">{offer.originalPrice}</span>
-                  )}
-                </div>
-                
-                {offer.originalPrice && (
-                  <div className="inline-flex items-center bg-green-500/10 text-green-600 text-xs font-semibold px-2 py-1 rounded-full mb-2">
-                    Save €{parseInt(offer.originalPrice.replace(/[^0-9]/g, '')) - parseInt(offer.price.replace(/[^0-9]/g, ''))}
-                  </div>
-                )}
-                
-                {offer.deposit && (
-                  <p className="text-sm text-muted-foreground">Deposit: {offer.deposit}</p>
-                )}
-                
+                <p className="text-sm font-medium text-foreground">Tailored proposal</p>
                 <p className="text-sm text-primary font-medium mt-2 flex items-center justify-center gap-1">
                   <Zap className="w-4 h-4" />
                   Delivery: {offer.deliveryTime}
@@ -165,27 +134,16 @@ const WebOffers = () => {
                   }`}
                   variant={offer.popular ? "default" : "outline"}
                   size="lg"
-                  onClick={() => window.open(offer.link, "_blank")}
+                  asChild
                 >
-                  {offer.isCustom ? <Calendar className="w-4 h-4 flex-shrink-0" /> : <ExternalLink className="w-4 h-4 flex-shrink-0" />}
-                  <span className="text-sm md:text-base text-center">{offer.cta}</span>
+                  <a href="/book"><Calendar className="w-4 h-4 flex-shrink-0" /><span className="text-sm md:text-base text-center">{offer.cta}</span></a>
                 </Button>
 
-                {!offer.isCustom && (
-                  <p className="text-xs text-muted-foreground text-center mt-4 flex items-center justify-center gap-2">
-                    <span className="w-1 h-1 rounded-full bg-green-500" />
-                    Secure payment
-                    <span className="w-1 h-1 rounded-full bg-green-500" />
-                    Invoice included
-                  </p>
-                )}
-
-                {offer.isCustom && (
+                
                   <p className="text-xs text-muted-foreground text-center mt-4 flex items-center justify-center gap-2">
                     <Briefcase className="w-3 h-3" />
                     Free 15-min discovery call
                   </p>
-                )}
               </div>
             </div>
           ))}

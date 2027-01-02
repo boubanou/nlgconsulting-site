@@ -21,14 +21,7 @@ const WebLanding = () => {
         "name": "Website in 72 Hours - NLG Studio",
         "provider": { "@type": "Organization", "name": "NLG Consulting", "url": "https://www.nlgconsulting.co" },
         "description": "Professional website development delivered in under 72 hours. Includes UX/UI design, copywriting, SEO optimization, CRM integration, and Stripe payment processing.",
-        "url": "https://www.nlgconsulting.co/web",
-        "offers": {
-          "@type": "AggregateOffer",
-          "lowPrice": "749",
-          "highPrice": "2499",
-          "priceCurrency": "EUR",
-          "offerCount": "3"
-        }
+        "url": "https://www.nlgconsulting.co/web"
       },
       {
         "@type": "BreadcrumbList",
@@ -41,7 +34,7 @@ const WebLanding = () => {
         "@type": "FAQPage",
         "mainEntity": [
           { "@type": "Question", "name": "Is the payment secure?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, all payments are processed by Stripe, the world leader in online payments. Your banking data is encrypted according to PCI-DSS standards and is never stored on our servers." } },
-          { "@type": "Question", "name": "What happens after the deposit?", "acceptedAnswer": { "@type": "Answer", "text": "Upon receiving your deposit, we contact you within 24 hours to schedule a 30-minute brief. Then, we begin creating your website." } },
+          { "@type": "Question", "name": "How do we start a project?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a discovery call. We agree the scope, delivery milestones and commercial terms in a written proposal before any payment or development." } },
           { "@type": "Question", "name": "Do I own the website?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. After full payment, you become 100% owner of your website. We provide the complete source code." } },
           { "@type": "Question", "name": "Is SEO included?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, all our packages include an optimized SEO structure with unique meta titles and descriptions for each page." } },
           { "@type": "Question", "name": "Can I use my own domain name?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, you can use your own domain name. Domain and DNS setup is included in all our packages." } }
@@ -54,7 +47,7 @@ const WebLanding = () => {
     <>
       <Helmet>
         <title>Website in 72 Hours | High-Converting B2B Sites | NLG Consulting</title>
-        <meta name="description" content="Get a revenue-ready website in 72 hours. Designed for conversion, optimized for SEO. From landing pages to full platforms. Starting at €749." />
+        <meta name="description" content="Get a revenue-ready website in 72 hours. Designed for conversion, optimized for SEO. From landing pages to full platforms." />
         <link rel="canonical" href="https://www.nlgconsulting.co/web" />
         <link rel="alternate" hrefLang="en" href="https://www.nlgconsulting.co/web" />
         <link rel="alternate" hrefLang="fr" href="https://www.nlgconsulting.co/fr/site-internet" />

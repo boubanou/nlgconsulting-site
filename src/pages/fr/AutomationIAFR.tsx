@@ -133,7 +133,7 @@ const AutomationIAFR = () => {
         <section className="py-16 px-4 bg-primary text-primary-foreground">
           <div className="container-tight text-center">
             <p className="text-sm uppercase tracking-wide opacity-80 mb-3">AI Automation Sprint</p>
-            <h2 className="text-primary-foreground mb-4">Commencez par un Workflow Réel — 1 250 € HT</h2>
+            <h2 className="text-primary-foreground mb-4">Demandez un devis pour automatiser un processus</h2>
             <p className="text-lg opacity-90 mb-3 max-w-2xl mx-auto">Un workflow clairement défini. Nous le cartographions, choisissons les bons outils, construisons une première version fonctionnelle lorsque les accès le permettent et documentons la mise en production.</p>
             <p className="text-sm opacity-80 mb-8 max-w-2xl mx-auto">Aucun engagement récurrent. Commencez petit, mesurez la valeur, puis étendez seulement si cela a du sens économiquement.</p>
             <Button asChild size="lg" variant="secondary"><Link to="/fr/rendez-vous">Parler de Votre Workflow <ArrowRight className="ml-2 w-4 h-4" /></Link></Button>
