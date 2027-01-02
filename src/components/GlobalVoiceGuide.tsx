@@ -258,6 +258,20 @@ const industryBoost = (text: string, lang: Lang, item: Recommendation) => {
 const getPrimaryRecommendation = (text: string, lang: Lang): Recommendation => {
   const lower = text.toLowerCase();
 
+  const wantsCall = /\b(?:book (?:a |an )?(?:call|meeting|appointment|demo)|schedule (?:a |an )?(?:call|meeting|appointment|demo)|rendez[ -]vous|prendre (?:un )?rdv)\b/i.test(lower);
+  const wantsQuote = /\b(?:quote|quotation|devis|personalised proposal|personalized proposal)\b/i.test(lower);
+  if (wantsCall || wantsQuote) {
+    const french = lang === "fr";
+    const title = wantsCall ? copy[lang].book : (french ? "Demander un devis" : "Request a tailored quote");
+    return {
+      key: wantsCall ? "booking" : "quote",
+      title,
+      description: title,
+      route: wantsCall ? (french ? "/fr/rendez-vous" : "/book") : (french ? "/fr/contact" : "/contact"),
+      score: 2,
+    };
+  }
+
   const scored = routes[lang].map((item) => {
     const keywordScore = item.keywords.reduce(
       (total, keyword) => total + (lower.includes(keyword) ? 2 : 0),
@@ -607,7 +621,7 @@ const GlobalVoiceGuide = () => {
     }
     setRecommendation(primary);
 
-    const aiSummary = await askGrego(
+    const aiSummary = primary.key === "quote" || primary.key === "booking" ? primary.title : await askGrego(
       previousContext ? `Previous request: ${previousContext}. New request: ${text}` : text,
       primary,
     );
